@@ -473,7 +473,11 @@ def mostrar_menu():
 
 
 def main():
-    """Punto de entrada: menú interactivo para gestionar productos, movimientos y reportes en memoria."""
+    """
+    Punto de entrada principal de la aplicación.
+    Inicializa el bucle interactivo del menú para gestionar productos,
+    movimientos de inventario, alertas de stock e indicadores de rendimiento.
+    """
     print("Bienvenido al sistema de gestión de inventario.")
     print("Los datos se guardan solo en memoria durante esta sesión.")
 
